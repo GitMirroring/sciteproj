@@ -1,7 +1,7 @@
 /**
  * statusbar.c - statusbar for SciteProj
  *
- *  Copyright 2009-2017 Andreas Rönnquist
+ *  Copyright 2009-2024 Andreas Rönnquist
  *
  * This file is part of SciteProj.
  *
