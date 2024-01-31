@@ -91,13 +91,13 @@ void set_statusbar_text (const gchar *text)
       newstring[newco] = '\0';
 
       // Pop what message that was previously on the statusbar stack
-      gtk_statusbar_pop (GTK_STATUSBAR(statusbar), context_id);
+      gtk_statusbar_pop (GTK_STATUSBAR (statusbar), context_id);
 
       // Push the new message (the statusbar will show the message that
       // is on top of the statusbar stack, the one pushed will be shown)
       // We popped the last one, because we don't take advantage of the
       // context_id system of the statusbar.
-      gtk_statusbar_push (GTK_STATUSBAR(statusbar), context_id, newstring);
+      gtk_statusbar_push (GTK_STATUSBAR (statusbar), context_id, newstring);
 
       g_free (newstring);
    }
