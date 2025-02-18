@@ -36,7 +36,7 @@
  *
  */
 
-gboolean check_for_old_style_config ();
+gboolean check_for_old_style_config (const gchar *teststring);
 int load_lua_config (gchar *filename, gchar *full_string);
 
 /**
