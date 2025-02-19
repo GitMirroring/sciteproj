@@ -2,6 +2,11 @@
 ChangeLog:
 ----------
 
+1.72
+   * Fix building with gcc-15
+   * Add more checks for null
+   * Formatting fixes and removal of unused code, code cleanups
+
 1.71
    * Fix a typo aready/already
 
