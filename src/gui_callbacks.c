@@ -213,26 +213,6 @@ static void fix_folders_step_through (GtkTreeView *tree_view, GtkTreeIter newite
 }
 
 
-gchar *remove_trailing_dot_folder (gchar *infolder)
-{
-   gchar *result = NULL;
-
-   if (g_str_has_suffix (infolder, "/.") == TRUE) {
-
-      int len = strlen (infolder);
-
-
-      result = g_strdup (infolder);
-
-      result[len - 2] = '\0';
-
-   } else {
-      result = g_strdup (infolder);
-   }
-
-   return result;
-}
-
 /**
  *
  */
@@ -253,10 +233,8 @@ void load_tree_at_iter (GtkTreeView *tree_view, GtkTreeIter *iter)
 
          gtk_tree_model_get (tree_model, iter, COLUMN_FILEPATH, &temp_folder_path, -1);
 
-         gchar *folder_path = g_path_get_dirname (temp_folder_path);
-
-         temp = folder_path;
-         folder_path = remove_trailing_dot_folder (temp);
+         temp = g_path_get_dirname (temp_folder_path);;
+         // gchar *folder_path = remove_trailing_dot_folder (temp);
          g_free (temp);
 
          // Load the wanted filter from the LUA config
